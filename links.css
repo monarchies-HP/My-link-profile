@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-image: url(.jpg);
+  background-size: cover;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.top-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.subscribe-btn, .share-btn {
+  background: white;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.profile-pic {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+}
+
+h2 {
+  margin: 10px 0;
+  font-size: 22px;
+  color: black;
+}
+
+.social-icons {
+  margin: 10px 0;
+}
+
+.social-icons img {
+  width: 30px;
+  margin: 0 5px;
+}
+
+.link-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn {
+  background-color:#C92100;
+  border: 2px solid #ffb6c1;
+  color: black;
+  padding: 15px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+  color:#FF2800;
+}
+
+.throne {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 10px;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+}
+
